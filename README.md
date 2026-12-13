@@ -28,7 +28,7 @@ Definição da estrutura dos dados das frutas, da lista encadeada e funções de
     - **Buscar** e exibir dados
 * Gera um novo arquivo binário com os dados atualizados. Essa geração pode ocorrer a qualquer momento da execução do Editor (a pedido do usuário), bem como no final da execução (obrigatoriamente, desde que os dados em memória tenham sido atualizados desde a última geração do arquivo binário).
 
-## 🍉 Exportador (`exportador/main.c`)
+## 🍉 Exportador (`exportador/exportador.c`)
 * Lê dados de um arquivo binário
 * Gera um arquivo texto contendo os dados, no mesmo formato do arquivo lido de entrada pelo **gerador**
 
